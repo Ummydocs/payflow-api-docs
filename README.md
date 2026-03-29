@@ -1,4 +1,4 @@
-# Payflow Payment API Documentation
+# Payflow Payments API Documentation
 A REST API for processing and managing online payments 
 ## Introduction
 This API allows developers to create payments, check payment status, and process refunds.
